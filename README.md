@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I'm MD Jasim Uddin
+🚀 CTO & Full Stack Developer | Laravel | Vue.js | React | Node.js | WordPress
 
-<!--
-**jasimraju/jasimraju** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a passionate software engineer with 9+ years of experience building scalable web applications, leading teams, and delivering innovative solutions.
 
-Here are some ideas to get you started:
+### 🧰 Tech Stack
+- **Languages:** PHP (OOP), JavaScript, TypeScript
+- **Frameworks:** Laravel, Vue.js, ReactJS, Node.js, CodeIgniter
+- **Databases:** MySQL, SQLite, MongoDB
+- **Other Skills:** API Integration, WordPress Plugin Development, Cloud Deployment
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Featured Projects
+- [CRM System (Laravel + Vue.js)](https://github.com/jasimraju/laravel-crm-demo)
+- [Task Management System](https://github.com/jasimraju/task-manager)
+- [WordPress Plugins](https://github.com/jasimraju/wp-plugin-collection)
+
+📫 **Reach me at:**  
+Email: raju311286@gmail.com  
+LinkedIn: [linkedin.com/in/jasim-uddin-440a03112](https://linkedin.com/in/jasim-uddin-440a03112)
